@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Moleculin Biotech, Inc. (Nasdaq: MBRX) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the Moleculin Biotech (Nasdaq: MBRX) investor relations page. Not affiliated with Moleculin Biotech, Inc.; the official IR site is https://moleculin.com/investors/.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@200..700&amp;family=Open+Sans:ital,wght@0,400..700;1,400&amp;family=Sometype+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#1c2efa,#fd6a00,#8a10d8" --strategy full-palette  (full-palette)
+     accent   #1c2efa oklch(0.478 0.286 266.4)
+     accent-2 #fd6a00 oklch(0.698 0.199 45.1)
+     accent-3 #8a10d8 oklch(0.51 0.258 304.8)
+     measured: white on --accent-ink 8.09:1, --accent-ink on --paper 7.87:1, --text-mid on --tint 5.65:1 */
+  --H: 266.4; --Hn: 266.4;
+  --accent:        oklch(0.78 0.110 266.4); /* bright: fills on light stock; text only on dark where --check proves >= 4.5; derived L0.78 */
+  --accent-lo:     oklch(0.78 0.110 266.4 / 0.14);
+  --accent-lt:     oklch(0.86 0.068 266.4); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.286 266.4); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.263 266.4); /* hover */
+  --accent-2:      oklch(0.698 0.199 45.1); /* real */
+  --accent-2-lt:   oklch(0.86 0.081 45.1);
+  --accent-2-ink:  oklch(0.46 0.131 45.1);
+  --accent-3:      oklch(0.51 0.258 304.8); /* real */
+  --accent-3-lt:   oklch(0.86 0.085 304.8);
+  --accent-3-ink:  oklch(0.46 0.239 304.8);
+  --ink:           oklch(0.26 0.010 266.4); /* headings */
+  --deep:          oklch(0.25 0.140 266.4); /* permanently dark band */
+  --deep-2:        oklch(0.18 0.112 266.4); /* gravest band / footer */
+  --paper:         oklch(0.99 0.004 266.4);
+  --card:          oklch(0.996 0.001 266.4);
+  --tint:          oklch(0.965 0.016 266.4); /* .sec-tint band, concept note, card interiors */
+  --tint-2:        oklch(0.91 0.035 266.4); /* borders, ghost outlines, the darker of two light bands */
+  --text:          oklch(0.31 0.009 266.4);
+  --text-mid:      oklch(0.49 0.011 266.4);
+  --line:          oklch(0.30 0.010 266.4 / 0.13);
+  --line-d:        oklch(0.98 0.009 266.4 / 0.14);
+  /* surface-slot defaults (foundation surface block); retune in surface.css */
+  --sheet-edge:    oklch(0.40 0.263 266.4 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.009 266.4 / 0.05);
+  --serif:         'Lexend', system-ui, sans-serif;
+  --sans:          'Open Sans', system-ui, sans-serif;
+  --mono:          'Sometype Mono', ui-monospace, monospace;
+  --wrap: clamp(1140px, 80vw, 1480px); --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* page stocks: literal brand colours + a warm stock at the orange hue (the site's own cream wash) */
+  --blue: #1c2efa; --orange: #fd6a00; --violet: #8a10d8;
+  --cream: oklch(0.972 0.016 55); --cream-2: oklch(0.91 0.045 52);
+  --night: oklch(0.23 0.13 285);
+  --slate: oklch(0.50 0.018 266.4);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:331px){.nav-tick{display:none}}
+/* mc:layer */
+/* ===== Moleculin visible layer: magazine grid, 12 columns, one 50/50 seam on split bands ===== */
+body{font-size:16.5px}
+h1,h2{font-weight:300;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,4.6vw,4.1rem);line-height:1.06}
+h2{font-size:clamp(1.85rem,3.3vw,3rem);line-height:1.12}
+h3{font-weight:500;font-size:1.12rem;line-height:1.3;letter-spacing:-.005em}
+.eyebrow{letter-spacing:.06em;text-transform:none;font-size:.86rem;margin-bottom:18px}
+.eyebrow::before{width:11px;height:12.7px;border-radius:0;background:var(--orange);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.sec-dark .eyebrow::before{background:var(--orange)}
+.small{font-size:.86rem;line-height:1.6;color:var(--text-mid)}
+.sec-dark .small{color:oklch(0.86 0.02 var(--Hn))}
+.fn{font-size:.64em;line-height:0;margin-left:1px}
+.fn a{color:var(--accent-ink);font-family:var(--mono);font-weight:500;padding:0 1px}
+.fn.sep::before{content:',';color:var(--text-mid)} .sec-dark .fn.sep::before{color:var(--accent-lt)}
+.sec-dark .fn a,footer .fn a{color:var(--accent-lt)}
+.btn{font-size:.9rem}
+.btn-white{background:#fff;color:var(--accent-ink)} .btn-white:hover{background:var(--cream)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.nav-logo img{height:34px}
+.nav-links{gap:22px}
+.nav-links .arw{font-size:0} .nav-links .arw::after{content:'\2192';font-size:.9rem}
+
+/* ---------- hero: the photograph dissolves out of the brand blue ---------- */
+.hero{position:relative;display:flex;flex-direction:column;padding:0!important;min-height:min(calc(100svh - 108px),840px);overflow:hidden;isolation:isolate}
+.hero-photo{position:absolute;inset:0 0 0 auto;width:66%;z-index:-2}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:40% 30%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 46%);mask-image:linear-gradient(to right,transparent 0,#000 46%)}
+/* the lattice runs down the seam and opens around the two faces */
+#hero-motif{position:absolute;z-index:-1;height:116%;top:-8%;left:39.5%;width:auto;max-width:none;-webkit-mask-image:radial-gradient(ellipse 58% 33% at 80% 36%,transparent 84%,#000 104%);mask-image:radial-gradient(ellipse 58% 33% at 80% 36%,transparent 84%,#000 104%)}
+.motif-node{transform-box:fill-box;transform-origin:center;animation:node 6.6s var(--ease) infinite;animation-delay:var(--n)}
+@keyframes node{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.8;transform:scale(.6)}}
+.hero-in{flex:1;display:flex;align-items:center;padding-block:clamp(44px,6vw,84px) clamp(28px,3vw,44px)}
+.hero-copy{max-width:min(620px,52%)}
+.hero .lead{margin:22px 0 30px;color:#fff;font-size:1.12rem;line-height:1.62;max-width:24.4em}
+.hero .eyebrow{color:#fff}
+.hero .fn a{color:#fff}
+.proofs-wrap{position:relative;padding-bottom:26px}
+.proofs{display:grid;grid-template-columns:1.25fr 1fr 1fr;background:var(--night);color:#fff}
+.proofs>div{padding:22px 28px 24px;border-left:1px solid oklch(1 0 0/.18)} .proofs>div:first-child{border-left:0}
+.proofs dt{font:300 clamp(1.5rem,2.3vw,2.1rem)/1.15 var(--serif);letter-spacing:-.02em}
+.proofs dd{margin-top:6px;font-size:.92rem;line-height:1.5;color:oklch(0.92 0.015 var(--Hn))}
+.motif-btn{position:absolute;right:0;top:-54px;min-height:44px;padding:0 14px;border:0;background:var(--night);color:#fff;font:500 .78rem var(--mono)}
+
+/* ---------- intro duo: heading beside its paragraph, never alone on a wide band ---------- */
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,76px);align-items:end;margin-bottom:clamp(34px,4vw,54px)}
+.duo-b p+p{margin-top:10px}
+
+/* ---------- signature: one hexagon per patient ---------- */
+.hx{display:inline-block;position:relative;flex:none;width:var(--u);height:calc(var(--u)*1.1547);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c)}
+.hx.no{background:oklch(0.80 0.02 var(--Hn))} .hx.no::before,.hx.crc::before{content:'';position:absolute;inset:2px;clip-path:inherit;background:var(--paper)}
+.hx.crc::before{background:var(--ct)}
+.arms{--g:clamp(34px,5vw,72px);--gap:5px;--u:calc((var(--aw) - 2*var(--g) - 13*var(--gap))/16);--aw:min(var(--wrap),100vw - 60px);display:grid;grid-template-columns:5fr 5fr 6fr;column-gap:var(--g);row-gap:30px}
+.arm h3{font-size:1.16rem} .arm-sub{font-size:.9rem;color:var(--text-mid)}
+.arm-n{display:flex;align-items:center;gap:14px;white-space:nowrap;margin:14px 0 20px;font-size:.95rem;line-height:1.4}
+.arm-n b{font:200 clamp(3.6rem,6.1vw,6rem)/.9 var(--serif);letter-spacing:-.06em;color:var(--cn)}
+.arm-c{margin-top:18px;font-size:.95rem} .arm-c b{font-weight:600;color:var(--ci,var(--cn))}
+.a190{--c:var(--orange);--ct:oklch(0.86 0.10 50);--cn:oklch(0.60 0.19 42);--ci:var(--accent-2-ink)}
+.a230{--c:var(--violet);--ct:oklch(0.83 0.10 304.8);--cn:var(--violet)}
+.actl{--c:var(--slate);--ct:oklch(0.82 0.015 var(--Hn));--cn:var(--slate)}
+.comb{display:flex;flex-direction:column;align-items:center;width:max-content}
+.hr{display:flex;gap:var(--gap)} .hr+.hr{margin-top:calc(var(--u)*-.2887 + var(--gap)*.87)}
+@media (prefers-reduced-motion:no-preference){.js .arms.in .hx:not(.no){animation:cell .55s var(--ease) backwards;animation-delay:calc(var(--i)*38ms)}}
+@keyframes cell{from{transform:scale(.2);opacity:0}}
+.key{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 30px;max-width:none;font-size:.9rem;padding-top:20px;border-top:1px solid var(--line)}
+.key span{display:inline-flex;align-items:center;gap:9px} .key .hx{--u:17px;--c:var(--ink);--ct:oklch(0.78 0.02 var(--Hn))}
+.arms>.small{grid-column:1/-1;max-width:100ch;margin-top:-14px}
+.facts4,.facts3{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(22px,3vw,40px);margin-top:clamp(38px,4.6vw,62px)}
+.facts3{grid-template-columns:repeat(3,1fr)}
+.facts4>div,.facts3>div{border-top:2px solid var(--accent-ink);padding-top:16px}
+.facts4 p,.facts3 p{margin-top:8px;font-size:.96rem}
+
+/* ---------- split bands ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;padding:0!important}
+.split>*{min-width:0}
+.split .half-in{padding:clamp(56px,6.4vw,96px) clamp(30px,4.4vw,68px) clamp(56px,6.4vw,96px) max(22px,calc(100% - var(--wrap)/2));display:flex;flex-direction:column;justify-content:center;height:100%}
+.split .mass+.half-in,.split>.half-in+.mass .half-in{padding-left:clamp(30px,4.4vw,68px);padding-right:max(22px,calc(100% - var(--wrap)/2))}
+.half-in>p+p{margin-top:16px} .half-in>h2+p{margin-top:20px}
+.photo{position:relative} .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.field-o{background-color:var(--orange);color:oklch(0.17 0.06 285)}
+.field-o .fn a{color:inherit;text-decoration:underline;text-underline-offset:2px} .field-o .small{color:inherit}
+.big{display:flex;align-items:baseline;gap:18px;font-family:var(--serif);line-height:.8}
+.big b{font-weight:200;font-size:clamp(8rem,17vw,16rem);letter-spacing:-.075em;margin-left:-.04em} .big span{font-size:clamp(1.6rem,3vw,2.6rem);font-weight:300}
+.half-in>.big-l{font-size:clamp(1.1rem,1.5vw,1.28rem);line-height:1.5;margin-top:34px}
+.ruled{list-style:none;margin:22px 0 18px} .ruled li{padding:11px 0;border-top:1px solid oklch(0.17 0.06 285/.4)} .ruled b{font-weight:700}
+#heart .photo img{object-position:74% 12%}
+.lvef{display:flex;align-items:flex-end;gap:clamp(14px,2vw,28px);margin:26px 0 4px!important;font-size:.95rem}
+.lvef b{display:block;font:200 clamp(2.9rem,5vw,4.6rem)/1 var(--serif);letter-spacing:-.05em;color:#fff} .lv-a{font:300 2rem/1 var(--serif);color:var(--orange);padding-bottom:34px}
+
+/* ---------- how it works ---------- */
+#design{padding-top:clamp(56px,5.6vw,84px)}
+.mag{display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,5vw,80px);align-items:center}
+.hexes{position:relative;display:flex;flex-direction:column;margin-left:calc(-1*clamp(0px,6vw,110px))}
+.hexes img{height:auto} .hex-a{width:78%} .hex-b{width:58%;margin:-19% 0 0 42%}
+.mag .lead{margin-top:18px}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:26px clamp(24px,3vw,44px);margin:34px 0 30px}
+.steps li{counter-increment:s;position:relative;padding-left:46px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-3px;width:30px;height:34.6px;display:grid;place-items:center;font:500 .86rem var(--mono);color:#fff;background:var(--accent-ink);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.steps p{margin-top:6px;font-size:.96rem}
+
+/* ---------- milestones + pipeline ---------- */
+.path{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);position:relative;margin-bottom:clamp(40px,5vw,64px)}
+.path::before{content:'';position:absolute;left:0;right:0;top:15px;height:3px;background:linear-gradient(to right,var(--blue),var(--violet) 45%,var(--orange))}
+.path li{position:relative;padding:48px 18px 0 0}
+.path li::before{content:'';position:absolute;left:0;top:0;width:29px;height:33.5px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c,var(--accent-ink))}
+.path li:not(.done)::after{content:'';position:absolute;left:4px;top:4.6px;width:21px;height:24.3px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--tint)}
+.path .next{--c:var(--orange)} .path li.next::after{width:11px;height:12.7px;left:9px;top:10.4px;background:#fff}
+.path b{display:block;font:400 1.2rem/1.2 var(--serif);color:var(--ink)} .path span{display:block;margin-top:6px;font-size:.92rem;line-height:1.45}
+.path .next b{font-weight:600;color:oklch(0.50 0.16 42)}
+.pipe{background:var(--card);padding:8px clamp(16px,2.4vw,32px) 10px;border:1px solid var(--line)}
+.pipe ul{list-style:none} .pr,.pipe-h{display:grid;grid-template-columns:3.2fr 5.2fr 4.4fr;gap:clamp(16px,2.4vw,34px);align-items:center;max-width:none}
+.pipe-h{font:500 .78rem var(--mono);color:var(--text-mid);padding:14px 0} .ph{display:grid;grid-template-columns:repeat(4,1fr)} .ph i{font-style:normal}
+.pr{border-top:1px solid var(--line);padding:15px 0} .pr-id b{display:block;font:500 1rem/1.3 var(--serif);color:var(--ink)} .pr-id span{font-size:.88rem;color:var(--text-mid)}
+.pr>p{font-size:.9rem;line-height:1.5}
+.pr-track{background-color:oklch(0.955 0.014 var(--Hn));background-image:repeating-linear-gradient(to right,transparent 0 calc(25% - 1px),#fff calc(25% - 1px) 25%);height:38px}
+.pr-bar{display:flex;align-items:center;height:100%;width:var(--w);padding-left:12px;color:#fff;background-color:var(--b);clip-path:polygon(0 0,calc(100% - 11px) 0,100% 50%,calc(100% - 11px) 100%,0 100%)}
+.pr-bar em{font:500 .82rem/1.15 var(--sans);font-style:normal}
+.t1{--b:var(--accent-ink)} .t2{--b:var(--accent-3-ink)} .t3{--b:oklch(0.50 0.15 42)}
+
+/* ---------- leadership ---------- */
+.team{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.6vw,38px)}
+.team img{width:128px;height:128px;border-radius:50%;object-fit:cover;margin-bottom:18px;outline:3px solid var(--rc,var(--blue));outline-offset:3px}
+.team li:nth-child(2){--rc:var(--violet)} .team li:nth-child(3){--rc:oklch(0.62 0.25 350)} .team li:nth-child(4){--rc:var(--orange)}
+.role{font-size:.9rem;color:var(--accent-ink);font-weight:600;margin:3px 0 8px} .team p:not(.role){font-size:.95rem}
+.advisers{margin-top:clamp(36px,4.4vw,58px);padding-top:22px;border-top:2px solid var(--accent-ink)}
+.advisers ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(18px,2.2vw,32px);margin-top:16px} .advisers b{display:block;font-weight:600;color:var(--ink);font-size:.98rem;line-height:1.4} .advisers span{display:block;margin-top:4px;font-size:.92rem;line-height:1.5;color:var(--text-mid)}
+
+/* ---------- investors ---------- */
+.inv-l{display:flex;flex-direction:column} .inv-l figure{flex:1 1 auto;min-height:340px;position:relative} .inv-l figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inv-l .field-b{flex:none} .inv .field-b .half-in{height:auto;padding:clamp(40px,4.4vw,64px) clamp(30px,4.4vw,68px) clamp(44px,4.8vw,72px) max(22px,calc(100% - var(--wrap)/2))}
+.field-b{background-color:var(--blue);color:#fff}
+.tagline{font:300 clamp(1.7rem,2.7vw,2.5rem)/1.15 var(--serif);letter-spacing:-.02em;color:#fff;margin-bottom:26px}
+.ctas.col{display:grid;grid-template-columns:1fr 1fr} .ctas.col .btn{justify-content:center;text-align:center;padding-inline:12px}
+address{font-style:normal;margin-top:30px;line-height:1.75} address b{display:block;font-weight:600} .lk{display:inline-block;text-decoration:underline;text-underline-offset:3px;text-decoration-color:oklch(1 0 0/.5)}
+.inv .table-scroll{margin:24px 0 14px;border-radius:0} table.fin th,table.fin td{padding:12px 16px} table.fin{min-width:440px} table.fin caption{text-transform:none;font-size:.8rem;padding:12px 16px} table.fin tbody th{font-weight:500} table.fin tbody tr:last-child>*{border-bottom:0} table.fin thead th.num{text-align:right}
+.news-h{margin-top:32px} .news{list-style:none;margin-top:8px} .news li{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)} .news li:first-child{border-top:0}
+.news time{font:500 .8rem/1.9 var(--mono);color:var(--text-mid)} .news a{font-size:.95rem;line-height:1.5;color:var(--accent-ink);font-weight:600} .news a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- footer ---------- */
+.foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-bottom:30px} .foot-logo{width:180px;height:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:4px 22px;max-width:none} .footer-links a{color:#fff;font-size:.92rem;text-decoration:underline;text-decoration-color:oklch(1 0 0/.35);text-underline-offset:4px}
+.sources-wrap{padding-top:22px;border-top:1px solid var(--line-d)} .sources-h{font:500 .86rem var(--mono);color:var(--accent-lt);margin-bottom:10px}
+.sources{padding-left:22px;font-size:.82rem;line-height:1.65;columns:2;column-gap:48px} .sources li{break-inside:avoid;margin-bottom:8px;padding-left:4px;scroll-margin-top:96px} .sources a{color:oklch(0.92 0.02 var(--Hn));text-decoration:underline;text-decoration-color:oklch(1 0 0/.35);text-underline-offset:3px} .sources li:target{background:oklch(1 0 0/.1)}
+.fls,.market-note{max-width:none;font-size:.82rem}
+[id^="fr-"]{scroll-margin-top:120px}
+
+@media (max-width:1180px) and (min-width:901px){.nav-links{gap:15px}.nav-links a:not(.btn){font-size:.8rem}.nav-tick{display:none}}
+@media (max-width:900px){
+  .hero{min-height:0} .hero-photo{position:relative;inset:auto;width:100%;height:300px;order:-1} .hero-photo img{object-position:52% 20%;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 42%);mask-image:linear-gradient(to top,transparent 0,#000 42%)}
+  #hero-motif{height:370px;top:-84px;left:-84px} .hero-in{padding-block:4px 30px} .hero-copy{max-width:none}
+  .proofs{grid-template-columns:1fr} .proofs>div{border-left:0;border-top:1px solid oklch(1 0 0/.18);padding:18px 20px} .proofs>div:first-child{border-top:0}
+  .proofs-wrap{padding-bottom:22px} .motif-btn{position:static;margin-top:10px;width:auto}
+  .duo,.mag,.split{grid-template-columns:1fr} .duo{align-items:start;gap:18px}
+  .arms{grid-template-columns:1fr;row-gap:44px;--aw:min(100vw - 44px,520px);--u:calc((var(--aw) - 5*var(--gap))/6)}
+  .key{flex-direction:column} .arms>.small{margin-top:-26px}
+  .facts4,.facts3,.advisers ul{grid-template-columns:1fr 1fr}
+  .split .half-in,.split .mass+.half-in,.split>.half-in+.mass .half-in,.inv .field-b .half-in{padding:48px 22px;height:auto}
+  .photo{aspect-ratio:3/2} .inv-l figure{flex:none;min-height:0;aspect-ratio:16/9}
+  .hexes{flex-direction:row;margin:0 0 6px -30px;align-items:center} .hex-a{width:58%} .hex-b{width:46%;margin:30% 0 0 -12%}
+  .path{grid-template-columns:1fr;gap:20px} .path::before{left:13px;right:auto;top:8px;bottom:30px;width:3px;height:auto;background:linear-gradient(to bottom,var(--blue),var(--violet) 45%,var(--orange))} .path li{padding:3px 0 0 48px;min-height:36px}
+  .pipe-h{display:none} .pipe li:first-child{border-top:0} .pr{grid-template-columns:1fr;gap:9px} .team{grid-template-columns:1fr 1fr} .sources{columns:1}
+}
+@media (max-width:620px){
+  .facts4,.facts3,.steps,.team{grid-template-columns:1fr} .team li{display:grid;grid-template-columns:84px 1fr;gap:18px} .team img{width:78px;height:78px;margin:4px 0 0 4px}
+  .ctas .btn{flex:1 1 100%;justify-content:center} .ctas.col{grid-template-columns:1fr} .news li{grid-template-columns:1fr;gap:0} .news a{display:block;padding:4px 0}
+  .inv table.fin{min-width:0} .inv table.fin th,.inv table.fin td{padding:11px 9px;font-size:.84rem} .inv table.fin th:first-child{padding-left:14px} .pr-bar{padding-left:8px} .pr-bar em{font-size:.76rem}
+  .lk{min-height:44px;display:inline-flex;align-items:center} address br{display:none} address{display:flex;flex-direction:column} .big b{font-size:9.4rem}
+}
+/* mc:surface */
+/* ===== Surface system, derived from the signature: the hexagon cell.
+   30-degree facet ruling (the cell's own edge angle) on every stock, polarity flipped per stock:
+   white = tint head wash over faint printed facets; tint/cream = BLIND WHITE facets; dark = negative facets.
+   Light stock: washes first (on top), ruling last (under). ===== */
+.sec-white{background-color:var(--paper);background-image:
+  linear-gradient(to bottom,var(--tint) 0,oklch(0.99 0.004 266.4/0) 240px),
+  repeating-linear-gradient(30deg,transparent 0 57px,oklch(0.30 0.06 266.4/.03) 57px 58px),
+  repeating-linear-gradient(-30deg,transparent 0 57px,oklch(0.30 0.06 266.4/.03) 57px 58px)}
+.sec-tint{background-color:var(--tint);background-image:
+  repeating-linear-gradient(30deg,transparent 0 57px,var(--blind-k) 57px 58px),
+  repeating-linear-gradient(-30deg,transparent 0 57px,var(--blind-k) 57px 58px)}
+.sec-cream{background-color:var(--cream);background-image:
+  repeating-linear-gradient(30deg,transparent 0 57px,var(--blind-k) 57px 58px),
+  repeating-linear-gradient(-30deg,transparent 0 57px,var(--blind-k) 57px 58px)}
+#hero{background-color:var(--blue);background-image:
+  linear-gradient(to bottom,oklch(0.40 0.26 268/.55),oklch(0.478 0.286 266.4/0) 46%)}
+#heart{background-color:var(--night);background-image:
+  linear-gradient(to right,oklch(0.30 0.17 290/.8),oklch(0.23 0.13 285/0) 70%),
+  repeating-linear-gradient(30deg,transparent 0 57px,var(--sheet-neg) 57px 58px),
+  repeating-linear-gradient(-30deg,transparent 0 57px,var(--sheet-neg) 57px 58px)}
+.field-o{background-image:
+  repeating-linear-gradient(30deg,transparent 0 56px,oklch(1 0 0/.13) 56px 58px),
+  repeating-linear-gradient(-30deg,transparent 0 56px,oklch(1 0 0/.13) 56px 58px)}
+.field-b{background-color:var(--blue);background-image:
+  linear-gradient(to bottom,oklch(0.40 0.26 268/.5),oklch(0.478 0.286 266.4/0) 60%)}
+footer{background-color:var(--deep-2);background-image:linear-gradient(to right,var(--blue),var(--violet) 45%,var(--orange));background-size:100% 6px;background-repeat:no-repeat}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with Moleculin Biotech, Inc. Official investor relations: <a href="https://moleculin.com/investors/" target="_blank" rel="noopener">moleculin.com/investors</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.png" alt="Moleculin" width="760" height="223"></span><span class="nav-tick">Nasdaq: MBRX</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#miracle">MIRACLE trial</a></li>
+        <li><a href="#need">The need</a></li>
+        <li><a href="#heart">Cardiac safety</a></li>
+        <li><a href="#design">How it works</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001659617&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://moleculin.com/presentations/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=nav" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="hero" class="hero sec-dark" aria-labelledby="hero-h">
+  <figure class="hero-photo"><img src="img/hero-family.jpg" alt="A woman in a headscarf reading with her daughter beside her" width="1501" height="701" fetchpriority="high"></figure>
+  <svg id="hero-motif" viewBox="-420 -420 500 840" aria-hidden="true" focusable="false"><g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><polygon points="-190.8,-364.5 -161.4,-347.5 -161.4,-313.5 -190.8,-296.5 -220.2,-313.5 -220.2,-347.5" opacity="0.43"/><polygon points="-95.4,-364.5 -66.0,-347.5 -66.0,-313.5 -95.4,-296.5 -124.8,-313.5 -124.8,-347.5" opacity="0.51"/><polygon points="0.0,-364.5 29.4,-347.5 29.4,-313.5 0.0,-296.5 -29.4,-313.5 -29.4,-347.5" opacity="0.54"/><polygon points="-238.5,-281.9 -209.1,-264.9 -209.1,-230.9 -238.5,-213.9 -267.9,-230.9 -267.9,-264.9" opacity="0.51"/><polygon points="-143.1,-281.9 -113.7,-264.9 -113.7,-230.9 -143.1,-213.9 -172.5,-230.9 -172.5,-264.9" opacity="0.64"/><polygon points="-47.7,-281.9 -18.3,-264.9 -18.3,-230.9 -47.7,-213.9 -77.1,-230.9 -77.1,-264.9" opacity="0.72"/><polygon points="-286.2,-199.2 -256.8,-182.2 -256.8,-148.2 -286.2,-131.2 -315.6,-148.2 -315.6,-182.2" opacity="0.54"/><polygon points="-190.8,-199.2 -161.4,-182.2 -161.4,-148.2 -190.8,-131.2 -220.2,-148.2 -220.2,-182.2" opacity="0.72"/><polygon points="-95.4,-199.2 -66.0,-182.2 -66.0,-148.2 -95.4,-131.2 -124.8,-148.2 -124.8,-182.2" opacity="0.64"/><polygon points="0.0,-199.2 29.4,-182.2 29.4,-148.2 0.0,-131.2 -29.4,-148.2 -29.4,-182.2" opacity="0.58"/><polygon points="-333.9,-116.6 -304.5,-99.6 -304.5,-65.6 -333.9,-48.6 -363.3,-65.6 -363.3,-99.6" opacity="0.51"/><polygon points="-238.5,-116.6 -209.1,-99.6 -209.1,-65.6 -238.5,-48.6 -267.9,-65.6 -267.9,-99.6" opacity="0.72"/><polygon points="-143.1,-116.6 -113.7,-99.6 -113.7,-65.6 -143.1,-48.6 -172.5,-65.6 -172.5,-99.6" opacity="0.58"/><polygon points="-47.7,-116.6 -18.3,-99.6 -18.3,-65.6 -47.7,-48.6 -77.1,-65.6 -77.1,-99.6" opacity="0.42"/><polygon points="-381.6,-34.0 -352.2,-17.0 -352.2,17.0 -381.6,34.0 -411.1,17.0 -411.1,-17.0" opacity="0.43"/><polygon points="-286.2,-34.0 -256.8,-17.0 -256.8,17.0 -286.2,34.0 -315.6,17.0 -315.6,-17.0" opacity="0.64"/><polygon points="-190.8,-34.0 -161.4,-17.0 -161.4,17.0 -190.8,34.0 -220.2,17.0 -220.2,-17.0" opacity="0.64"/><polygon points="-95.4,-34.0 -66.0,-17.0 -66.0,17.0 -95.4,34.0 -124.8,17.0 -124.8,-17.0" opacity="0.42"/><polygon points="-333.9,48.6 -304.5,65.6 -304.5,99.6 -333.9,116.6 -363.3,99.6 -363.3,65.6" opacity="0.51"/><polygon points="-238.5,48.6 -209.1,65.6 -209.1,99.6 -238.5,116.6 -267.9,99.6 -267.9,65.6" opacity="0.72"/><polygon points="-143.1,48.6 -113.7,65.6 -113.7,99.6 -143.1,116.6 -172.5,99.6 -172.5,65.6" opacity="0.58"/><polygon points="-47.7,48.6 -18.3,65.6 -18.3,99.6 -47.7,116.6 -77.1,99.6 -77.1,65.6" opacity="0.42"/><polygon points="-286.2,131.2 -256.8,148.2 -256.8,182.2 -286.2,199.2 -315.6,182.2 -315.6,148.2" opacity="0.54"/><polygon points="-190.8,131.2 -161.4,148.2 -161.4,182.2 -190.8,199.2 -220.2,182.2 -220.2,148.2" opacity="0.72"/><polygon points="-95.4,131.2 -66.0,148.2 -66.0,182.2 -95.4,199.2 -124.8,182.2 -124.8,148.2" opacity="0.64"/><polygon points="0.0,131.2 29.4,148.2 29.4,182.2 0.0,199.2 -29.4,182.2 -29.4,148.2" opacity="0.58"/><polygon points="-238.5,213.9 -209.1,230.9 -209.1,264.9 -238.5,281.9 -267.9,264.9 -267.9,230.9" opacity="0.51"/><polygon points="-143.1,213.9 -113.7,230.9 -113.7,264.9 -143.1,281.9 -172.5,264.9 -172.5,230.9" opacity="0.64"/><polygon points="-47.7,213.9 -18.3,230.9 -18.3,264.9 -47.7,281.9 -77.1,264.9 -77.1,230.9" opacity="0.72"/><polygon points="-190.8,296.5 -161.4,313.5 -161.4,347.5 -190.8,364.5 -220.2,347.5 -220.2,313.5" opacity="0.43"/><polygon points="-95.4,296.5 -66.0,313.5 -66.0,347.5 -95.4,364.5 -124.8,347.5 -124.8,313.5" opacity="0.51"/><polygon points="0.0,296.5 29.4,313.5 29.4,347.5 0.0,364.5 -29.4,347.5 -29.4,313.5" opacity="0.54"/><path opacity=".34" d="M-66.0 -330.5L-29.4 -330.5M-110.1 -305.0L-128.4 -273.4M-80.7 -305.0L-62.4 -273.4M-14.7 -305.0L-33.0 -273.4M-209.1 -247.9L-172.5 -247.9M-253.2 -222.4L-271.5 -190.7M-223.8 -222.4L-205.5 -190.7M-113.7 -247.9L-77.1 -247.9M-157.8 -222.4L-176.1 -190.7M-128.4 -222.4L-110.1 -190.7M-256.8 -165.2L-220.2 -165.2M-300.9 -139.7L-319.2 -108.1M-271.5 -139.7L-253.2 -108.1M-161.4 -165.2L-124.8 -165.2M-205.5 -139.7L-223.8 -108.1M-176.1 -139.7L-157.8 -108.1M-66.0 -165.2L-29.4 -165.2M-110.1 -139.7L-128.4 -108.1M-80.7 -139.7L-62.4 -108.1M-14.7 -139.7L-33.0 -108.1M-209.1 -82.6L-172.5 -82.6M-253.2 -57.1L-271.5 -25.5M-223.8 -57.1L-205.5 -25.5M-113.7 -82.6L-77.1 -82.6M-157.8 -57.1L-176.1 -25.5M-128.4 -57.1L-110.1 -25.5M-62.4 -57.1L-80.7 -25.5M-352.2 0.0L-315.6 0.0M-366.9 25.5L-348.6 57.1M-161.4 0.0L-124.8 0.0M-205.5 25.5L-223.8 57.1M-176.1 25.5L-157.8 57.1M-110.1 25.5L-128.4 57.1M-80.7 25.5L-62.4 57.1M-304.5 82.6L-267.9 82.6M-319.2 108.1L-300.9 139.7M-209.1 82.6L-172.5 82.6M-253.2 108.1L-271.5 139.7M-223.8 108.1L-205.5 139.7M-62.4 108.1L-80.7 139.7M-33.0 108.1L-14.7 139.7M-256.8 165.2L-220.2 165.2M-271.5 190.7L-253.2 222.4M-161.4 165.2L-124.8 165.2M-205.5 190.7L-223.8 222.4M-176.1 190.7L-157.8 222.4M-66.0 165.2L-29.4 165.2M-110.1 190.7L-128.4 222.4M-80.7 190.7L-62.4 222.4M-209.1 247.9L-172.5 247.9M-223.8 273.4L-205.5 305.0M-113.7 247.9L-77.1 247.9M-157.8 273.4L-176.1 305.0M-128.4 273.4L-110.1 305.0M-62.4 273.4L-80.7 305.0M-33.0 273.4L-14.7 305.0M-161.4 330.5L-124.8 330.5"/></g><g fill="#fd6a00"><polygon class="motif-node" style="--n:-0.0s" points="-190.8,-355.5 -169.1,-343.0 -169.1,-318.0 -190.8,-305.5 -212.5,-318.0 -212.5,-343.0"/><polygon class="motif-node" style="--n:-1.1s" points="-286.2,-190.2 -264.6,-177.7 -264.6,-152.7 -286.2,-140.2 -307.9,-152.7 -307.9,-177.7"/><polygon class="motif-node" style="--n:-2.2s" points="-333.9,-107.6 -312.3,-95.1 -312.3,-70.1 -333.9,-57.6 -355.6,-70.1 -355.6,-95.1"/><polygon class="motif-node" style="--n:-3.3s" points="-238.5,57.6 -216.9,70.1 -216.9,95.1 -238.5,107.6 -260.2,95.1 -260.2,70.1"/><polygon class="motif-node" style="--n:-4.4s" points="-95.4,140.2 -73.8,152.7 -73.8,177.7 -95.4,190.2 -117.1,177.7 -117.1,152.7"/><polygon class="motif-node" style="--n:-5.5s" points="-190.8,305.5 -169.2,318.0 -169.2,343.0 -190.8,355.5 -212.5,343.0 -212.5,318.0"/></g></svg>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Moleculin Biotech &middot; Nasdaq: MBRX</p>
+      <h1 id="hero-h">A re-engineered anthracycline in a pivotal trial for leukemia</h1>
+      <p class="lead">Anthracyclines are used to treat about half of all cancers, and heart toxicity limits how much a patient can receive.<sup class="fn"><a href="#fn-1" id="fr-1" aria-label="Source 1">1</a></sup> Moleculin&rsquo;s lead drug, Annamycin, is designed to lack that toxicity and to avoid multidrug resistance.</p>
+      <div class="ctas">
+        <a class="btn btn-white" href="https://moleculin.com/presentations/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=hero" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037012/ex_1046129.htm" target="_blank" rel="noopener">Explore Quarterly Results</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap proofs-wrap">
+    <dl class="proofs">
+      <div><dt>43% and 36%</dt><dd>complete remission at the two Annamycin doses, against 12% on control, in the first interim analysis of 45 patients<sup class="fn"><a href="#fn-2" id="fr-2" aria-label="Source 2">2</a></sup></dd></div>
+      <div><dt>90 patients</dt><dd>across five completed trials, with no clinical or subclinical evidence of cardiotoxicity<sup class="fn"><a href="#fn-3" id="fr-3" aria-label="Source 3">3</a></sup></dd></div>
+      <div><dt>Q1 2027</dt><dd>expected readout of all 90 patients in Part A of the pivotal MIRACLE trial<sup class="fn"><a href="#fn-4" id="fr-4" aria-label="Source 4">4</a></sup></dd></div>
+    </dl>
+    <button class="motif-btn" type="button" data-motif-toggle aria-pressed="false">Pause motion</button>
+  </div>
+</section>
+
+<section id="miracle" class="sec-white" aria-labelledby="miracle-h">
+  <div class="wrap">
+    <div class="duo">
+      <div><p class="eyebrow">MIRACLE, pivotal Phase 2/3</p>
+      <h2 id="miracle-h">At both doses, complete remission ran at least three times control</h2></div>
+      <div class="duo-b"><p>MIRACLE is a randomized, double-blind, placebo-controlled trial in adults whose acute myeloid leukemia (AML) came back or did not respond after one prior therapy. Everyone receives cytarabine. Two arms add Annamycin and the third adds placebo.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p>
+      <p>Each hexagon is one of the first 45 patients, measured after a single cycle of treatment.</p></div>
+    </div>
+    <div class="arms reveal" data-viz>
+      <div class="arm a190">
+        <h3>Annamycin 190 mg/m&sup2;</h3><p class="arm-sub">plus cytarabine</p>
+        <p class="arm-n"><b>43%</b><span>complete remission<br>6 of 14 patients</span></p>
+        <div class="comb" role="img" aria-label="14 hexagons, one per patient: 6 complete remission, 1 composite remission only, 7 neither"><span class="hr"><i class="hx no" style="--i:0"></i><i class="hx no" style="--i:1"></i><i class="hx no" style="--i:2"></i><i class="hx no" style="--i:3"></i><i class="hx no" style="--i:4"></i></span><span class="hr"><i class="hx cr" style="--i:5"></i><i class="hx crc" style="--i:6"></i><i class="hx no" style="--i:7"></i><i class="hx no" style="--i:8"></i></span><span class="hr"><i class="hx cr" style="--i:9"></i><i class="hx cr" style="--i:10"></i><i class="hx cr" style="--i:11"></i><i class="hx cr" style="--i:12"></i><i class="hx cr" style="--i:13"></i></span></div>
+        <p class="arm-c"><b>50%</b> composite remission, 7 of 14</p>
+      </div>
+      <div class="arm a230">
+        <h3>Annamycin 230 mg/m&sup2;</h3><p class="arm-sub">plus cytarabine</p>
+        <p class="arm-n"><b>36%</b><span>complete remission<br>5 of 14 patients</span></p>
+        <div class="comb" role="img" aria-label="14 hexagons, one per patient: 5 complete remission, 3 composite remission only, 6 neither"><span class="hr"><i class="hx no" style="--i:0"></i><i class="hx no" style="--i:1"></i><i class="hx no" style="--i:2"></i><i class="hx no" style="--i:3"></i><i class="hx no" style="--i:4"></i></span><span class="hr"><i class="hx crc" style="--i:5"></i><i class="hx crc" style="--i:6"></i><i class="hx crc" style="--i:7"></i><i class="hx no" style="--i:8"></i></span><span class="hr"><i class="hx cr" style="--i:9"></i><i class="hx cr" style="--i:10"></i><i class="hx cr" style="--i:11"></i><i class="hx cr" style="--i:12"></i><i class="hx cr" style="--i:13"></i></span></div>
+        <p class="arm-c"><b>57%</b> composite remission, 8 of 14</p>
+      </div>
+      <div class="arm actl">
+        <h3>Control</h3><p class="arm-sub">placebo plus cytarabine</p>
+        <p class="arm-n"><b>12%</b><span>complete remission<br>2 of 17 patients</span></p>
+        <div class="comb" role="img" aria-label="17 hexagons, one per patient: 2 complete remission, 3 composite remission only, 12 neither"><span class="hr"><i class="hx no" style="--i:0"></i><i class="hx no" style="--i:1"></i><i class="hx no" style="--i:2"></i><i class="hx no" style="--i:3"></i><i class="hx no" style="--i:4"></i><i class="hx no" style="--i:5"></i></span><span class="hr"><i class="hx no" style="--i:6"></i><i class="hx no" style="--i:7"></i><i class="hx no" style="--i:8"></i><i class="hx no" style="--i:9"></i><i class="hx no" style="--i:10"></i></span><span class="hr"><i class="hx cr" style="--i:11"></i><i class="hx cr" style="--i:12"></i><i class="hx crc" style="--i:13"></i><i class="hx crc" style="--i:14"></i><i class="hx crc" style="--i:15"></i><i class="hx no" style="--i:16"></i></span></div>
+        <p class="arm-c"><b>29%</b> composite remission, 5 of 17</p>
+      </div>
+      <p class="key"><span><i class="hx cr"></i>Complete remission (the primary endpoint)</span><span><i class="hx crc"></i>Remission with partial or incomplete blood count recovery</span><span><i class="hx no"></i>Neither</span></p>
+      <p class="small">First prespecified interim analysis, intent-to-treat, preliminary. Part A is designed to select the dose; statistical significance was not expected at 45 patients.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup><sup class="fn sep"><a href="#fn-5" id="fr-5" aria-label="Source 5">5</a></sup></p>
+    </div>
+    <div class="facts4">
+      <div><h3>Monitors said continue</h3><p>The independent Data Monitoring Committee reviewed the interim data and recommended the trial go on without amendment, with all three arms maintained.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p></div>
+      <div><h3>Part A is complete</h3><p>All 90 patients have been enrolled and treated, at 22 sites in seven countries. Unblinded results are expected in the first quarter of 2027.<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup></p></div>
+      <div><h3>A defined path with FDA</h3><p>Moleculin previously reached agreement with the FDA that a successful MIRACLE trial could be sufficient to support a New Drug Application.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p></div>
+      <div><h3>Built on MB-106</h3><p>In the earlier Phase 1B/2 trial, 50% of ten second-line patients reached complete remission. Eight complete remissions across first- to third-line patients lasted a median of 13.1 months.<sup class="fn"><a href="#fn-6" id="fr-6" aria-label="Source 6">6</a></sup></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="need" class="split sec-cream" aria-labelledby="need-h">
+  <div class="half-in">
+    <p class="eyebrow">The unmet need</p>
+    <h2 id="need-h">When first-line treatment fails, options run short</h2>
+    <p>About 21,000 people in the US are diagnosed with AML each year, and Moleculin estimates that about 12,600 reach second-line treatment.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p>
+    <p>Venetoclax has changed first-line care for older patients. Once it stops working, published reports put median survival at two to four months.<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup></p>
+    <p>MIRACLE enrolled that group in numbers: 47 of the 90 Part A patients had already received venetoclax. In preliminary blinded data, pooled across all three arms including control, 32% of them reached composite remission after one cycle. Moleculin knows of no other randomized controlled trial that has reported results in post-venetoclax patients.<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup></p>
+  </div>
+  <div class="mass field-o">
+    <div class="half-in">
+      <p class="big"><b>99</b><span>of 100</span></p>
+      <p class="big-l">US hematologists and oncologists surveyed would consider Annamycin for relapsed or refractory AML patients who are eligible for intensive therapy.<sup class="fn"><a href="#fn-7" id="fr-7" aria-label="Source 7">7</a></sup></p>
+      <ul class="ruled"><li><b>91 of 100</b> would consider it for patients who are not eligible</li><li><b>78%</b> reported a moderate-to-high likelihood of prescribing</li><li><b>59%</b> rated the profile very compelling</li></ul>
+      <p class="small">Survey by Research Partnership for Moleculin, July 17 to 30, 2026. Physicians saw a blinded investigational profile; answers are hypothetical intent, not a sales forecast.</p>
+    </div>
+  </div>
+</section>
+
+<section id="heart" class="split flip sec-dark" aria-labelledby="heart-h">
+  <figure class="mass photo"><img src="img/clinician-patient.jpg" alt="A clinician with a stethoscope smiling with a patient" width="941" height="701" loading="lazy"></figure>
+  <div class="half-in">
+    <p class="eyebrow">Cardiac safety</p>
+    <h2 id="heart-h">Five trials, 90 patients, no evidence of heart damage</h2>
+    <p>Conventional anthracyclines carry a lifetime dose limit because their damage to the heart builds up. For doxorubicin, that limit is 550 mg/m&sup2;.<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup> Patients in this analysis received a median cumulative Annamycin dose of 660 mg/m&sup2;, and 81 of the 90 were dosed above the limit.<sup class="fn"><a href="#fn-3" aria-label="Source 3">3</a></sup><sup class="fn sep"><a href="#fn-5" aria-label="Source 5">5</a></sup></p>
+    <p class="lvef"><span><b>60.6%</b>before treatment</span><span class="lv-a" aria-hidden="true">&rarr;</span><span><b>60.0%</b>after treatment</span></p>
+    <p class="small">Mean left ventricular ejection fraction, the share of blood the heart pumps with each beat; no statistically significant difference (p=0.84). Paired echocardiograms were available for 78 patients.<sup class="fn"><a href="#fn-3" aria-label="Source 3">3</a></sup></p>
+    <p>The pooled analysis was published in <i>Frontiers in Cardiovascular Medicine</i> in September 2026 after independent evaluation by a cardio-oncology laboratory at Cleveland Clinic.<sup class="fn"><a href="#fn-3" aria-label="Source 3">3</a></sup> MIRACLE&rsquo;s first interim analysis has shown the same picture: no signs, symptoms or echocardiographic findings suggestive of cardiotoxicity.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p>
+  </div>
+</section>
+
+<section id="design" class="sec-white" aria-labelledby="design-h">
+  <div class="wrap mag">
+    <div class="hexes">
+      <img class="hex-a" src="img/hex-lab.webp" alt="Pipette over laboratory dishes, with molecular structures overlaid" width="858" height="919" loading="lazy">
+      <img class="hex-b" src="img/hex-microscope.webp" alt="Scientist looking into a microscope" width="859" height="920" loading="lazy">
+    </div>
+    <div class="mag-t">
+      <p class="eyebrow">How Annamycin works</p>
+      <h2 id="design-h">A trusted drug class, rebuilt at the molecule</h2>
+      <p class="lead">Annamycin (naxtarubicin) combines features of three anthracyclines in clinical use with two new structural changes and a lipid carrier.<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup></p>
+      <ol class="steps">
+        <li><h3>Breaks cancer&rsquo;s copying machinery</h3><p>It inhibits topoisomerase II, the enzyme that cuts and reseals DNA so it can be copied. DNA damage builds up and the cell can die.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></li>
+        <li><h3>Gets past drug resistance</h3><p>It is designed to bypass MDR1, the pump that pushes some chemotherapies out of cancer cells.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></li>
+        <li><h3>Steers away from the heart</h3><p>Its neutral charge is designed to reduce binding to cardiolipin, a key contributor to anthracycline build-up in heart tissue.<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup></p></li>
+        <li><h3>Carries more drug to the marrow</h3><p>In animal studies, the lipid-delivered drug reached about four times the bone marrow level of doxorubicin. Bone marrow is where AML resides.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></li>
+      </ol>
+      <p>Annamycin is designed to work without a specific mutation. About half of relapsed or refractory AML patients have no match for a targeted therapy.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline" class="sec-tint" aria-labelledby="pipeline-h">
+  <div class="wrap">
+    <div class="duo">
+      <div><p class="eyebrow">Milestones and pipeline</p>
+      <h2 id="pipeline-h">Next: a 90-patient readout, then Part&nbsp;B of the pivotal trial</h2></div>
+      <div class="duo-b"><p>The Part A results will choose the dose. Part B then randomizes about 222 more patients to that dose or control,<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup> and the selected Part A patients carry forward into the final analysis.<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup> Dates from 2027 on are company plans as of December 4, 2026.<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></div>
+    </div>
+    <ol class="path reveal">
+      <li class="done"><b>Jun 2026</b><span>First 45 patients unblinded</span></li>
+      <li class="done"><b>Q3 2026</b><span>Part A fully enrolled, 90 patients</span></li>
+      <li class="next"><b>Q1 2027</b><span>Unblinded readout of all 90 patients and dose selection</span></li>
+      <li><b>2H 2027</b><span>Part B and a pancreatic cancer trial begin</span></li>
+      <li><b>2H 2028</b><span>Part B recruited; primary efficacy data</span></li>
+      <li><b>2028 to 2029</b><span>Rolling NDA submission for accelerated approval</span></li>
+    </ol>
+    <div class="pipe reveal" data-viz>
+      <p class="pipe-h" aria-hidden="true"><span>Program</span><span class="ph"><i>Preclinical</i><i>Phase 1</i><i>Phase 2</i><i>Phase 3</i></span><span>Status</span></p>
+      <ul>
+        <li class="pr t1"><div class="pr-id"><b>AML, second line</b><span>Annamycin + cytarabine</span></div><div class="pr-track"><span class="pr-bar" style="--w:82%"><em>Phase 2/3, MIRACLE</em></span></div><p>Part A treated; unblinded results expected Q1 2027<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup></p></li>
+        <li class="pr t1"><div class="pr-id"><b>Soft tissue sarcoma, lung metastases</b><span>Annamycin</span></div><div class="pr-track"><span class="pr-bar" style="--w:75%"><em>Phase 1B/2 complete</em></span></div><p>Median overall survival of 13.5 months in 36 patients, as median seventh-line therapy<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></p></li>
+        <li class="pr t1"><div class="pr-id"><b>Pancreatic cancer</b><span>Annamycin</span></div><div class="pr-track"><span class="pr-bar" style="--w:25%"><em>Preclinical</em></span></div><p>With a PD-1 inhibitor, mice outlived those given either agent alone;<sup class="fn"><a href="#fn-8" id="fr-8" aria-label="Source 8">8</a></sup> physician-sponsored trial planned for 2H 2027<sup class="fn"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></li>
+        <li class="pr t2"><div class="pr-id"><b>Glioblastoma</b><span>WP1066, oral</span></div><div class="pr-track"><span class="pr-bar" style="--w:62%"><em>Phase 1B/2</em></span></div><p>Investigator-sponsored trial in combination with radiation<sup class="fn"><a href="#fn-9" id="fr-9" aria-label="Source 9">9</a></sup></p></li>
+        <li class="pr t2"><div class="pr-id"><b>Pediatric brain tumors</b><span>WP1066</span></div><div class="pr-track"><span class="pr-bar" style="--w:50%"><em>Phase 1 complete</em></span></div><p>Emory University; Phase 2 in planning<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup></p></li>
+        <li class="pr t3"><div class="pr-id"><b>Glioblastoma and virology</b><span>WP1122</span></div><div class="pr-track"><span class="pr-bar" style="--w:50%"><em>Phase 2 ready</em></span></div><p>Ready for an investigator-initiated Phase 2 trial<sup class="fn"><a href="#fn-5" aria-label="Source 5">5</a></sup></p></li>
+      </ul>
+    </div>
+    <div class="facts3">
+      <div><h3>Regulatory designations</h3><p>FDA Fast Track and Orphan Drug status for relapsed or refractory AML, FDA Orphan Drug status for soft tissue sarcoma, and European Medicines Agency orphan status for relapsed or refractory AML.<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup></p></div>
+      <div><h3>Patents to 2040</h3><p>Composition-of-matter protection runs through 2040, with the potential to extend as far as 2045.<sup class="fn"><a href="#fn-4" aria-label="Source 4">4</a></sup> The Annamycin estate covers more than 20 jurisdictions, with a Korean patent allowance announced in November 2026.<sup class="fn"><a href="#fn-10" id="fr-10" aria-label="Source 10">10</a></sup></p></div>
+      <div><h3>Research partners</h3><p>Core technology is licensed from The University of Texas MD Anderson Cancer Center.<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup> In December 2026, Moleculin announced a material transfer agreement with the University of Pittsburgh and UPMC Hillman Cancer Center for pancreatic cancer research.<sup class="fn"><a href="#fn-11" id="fr-11" aria-label="Source 11">11</a></sup></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="leadership" class="sec-white" aria-labelledby="leadership-h">
+  <div class="wrap">
+    <div class="duo">
+      <div><p class="eyebrow">Leadership</p>
+      <h2 id="leadership-h">A team that has taken cancer drugs through FDA approval</h2></div>
+      <div class="duo-b"><p>The people running MIRACLE have worked on both sides of the approval process, and leading AML physicians advise the company.<sup class="fn"><a href="#fn-12" id="fr-12" aria-label="Source 12">12</a></sup><sup class="fn sep"><a href="#fn-6" aria-label="Source 6">6</a></sup></p></div>
+    </div>
+    <ul class="team">
+      <li><img src="img/exec-klemp.jpg" alt="Walter Klemp" width="181" height="181" loading="lazy"><div><h3>Walter V. Klemp</h3><p class="role">Chairman, President and CEO</p><p>Co-founded Moleculin and Soliton, a medical device company acquired by AbbVie in December 2021 for about $550 million.</p></div></li>
+      <li><img src="img/exec-waymack.jpg" alt="Paul Waymack" width="181" height="182" loading="lazy"><div><h3>John Paul Waymack, MD, ScD</h3><p class="role">Senior Chief Medical Officer</p><p>Former FDA medical officer who helped develop arsenic trioxide (Trisenox) for acute promyelocytic leukemia.</p></div></li>
+      <li><img src="img/exec-picker.jpg" alt="Donald Picker" width="160" height="160" loading="lazy"><div><h3>Donald Picker, PhD</h3><p class="role">Chief Scientific Officer</p><p>Led the development of the chemotherapies carboplatin and cisplatin from concept to FDA approval.</p></div></li>
+      <li><img src="img/exec-foster.jpg" alt="Jonathan Foster" width="181" height="181" loading="lazy"><div><h3>Jonathan P. Foster</h3><p class="role">Executive VP and CFO</p><p>More than 40 years of financial experience, including more than 20 as CFO of public companies.</p></div></li>
+    </ul>
+    <div class="advisers">
+      <h3>Scientific advisers<sup class="fn"><a href="#fn-13" id="fr-13" aria-label="Source 13">13</a></sup><sup class="fn sep"><a href="#fn-6" aria-label="Source 6">6</a></sup></h3>
+      <ul>
+        <li><b>Waldemar Priebe, PhD</b><span>MD Anderson Cancer Center; founding scientist and board chair</span></li>
+        <li><b>Michael Andreeff, MD, PhD</b><span>MD Anderson Cancer Center</span></li>
+        <li><b>Jorge E. Cortes, MD</b><span>University of Alabama at Birmingham</span></li>
+        <li><b>Gail J. Roboz, MD</b><span>Weill Cornell Medicine and NewYork-Presbyterian</span></li>
+        <li><b>Daniel D. Von Hoff, MD</b><span>TGen and City of Hope</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="investors" class="split inv sec-tint" aria-labelledby="investors-h">
+  <div class="mass inv-l">
+    <figure><img src="img/walking-family.jpg" alt="A family walking hand in hand across a lawn" width="1024" height="576" loading="lazy"></figure>
+    <div class="field-b sec-dark"><div class="half-in">
+      <p class="tagline">Better treatments, more tomorrows</p>
+      <div class="ctas col">
+        <a class="btn btn-white" href="https://moleculin.com/presentations/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037012/ex_1046129.htm" target="_blank" rel="noopener">Explore Quarterly Results</a>
+        <a class="btn btn-ghost-light" href="https://event.choruscall.com/mediaframe/webcast.html?webcastid=SoNpJynS" target="_blank" rel="noopener">Watch the Analyst Day replay</a>
+        <a class="btn btn-ghost-light" href="https://moleculin.com/alerts/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=alerts" target="_blank" rel="noopener">Sign up for investor alerts</a>
+      </div>
+      <address><b>Investor relations</b>Jenene Thomas, JTC Team, LLC<br><a class="lk" href="mailto:mbrx@jtcir.com">mbrx@jtcir.com</a><br><a class="lk" href="tel:+19088240775">908-824-0775</a></address>
+    </div></div>
+  </div>
+  <div class="half-in">
+    <p class="eyebrow">Investor information</p>
+    <h2 id="investors-h">Financial snapshot and latest news</h2>
+    <div class="table-scroll">
+      <table class="fin">
+        <caption>USD millions, as filed</caption>
+        <thead><tr><th scope="col">Period</th><th scope="col" class="num">R&amp;D</th><th scope="col" class="num">Net loss</th><th scope="col" class="num">Cash at end</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Nine months to Sep 30, 2026</th><td class="num">$15.3</td><td class="num">$27.0</td><td class="num">$7.3</td></tr>
+          <tr><th scope="row">Year 2025</th><td class="num">$15.9</td><td class="num">$33.6</td><td class="num">$8.9</td></tr>
+          <tr><th scope="row">Year 2024</th><td class="num">$17.7</td><td class="num">$26.0</td><td class="num">$4.3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">Moleculin is pre-revenue. The 2025 net loss includes a $31.0 million non-cash loss on issuing warrant liabilities and a $24.4 million non-cash gain on their fair value.<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup> 1,061,533 shares were outstanding at November 6, 2026.<sup class="fn"><a href="#fn-14" id="fr-14" aria-label="Source 14">14</a></sup></p>
+    <h3 class="news-h">Latest news</h3>
+    <ul class="news">
+      <li><time datetime="2026-12-14">Dec 14, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926039561/ex_1057288.htm" target="_blank" rel="noopener">Moleculin Presents Encouraging Interim Data From Pivotal MIRACLE Trial at the 68th American Society of Hematology (ASH) Annual Meeting</a></li>
+      <li><time datetime="2026-12-08">Dec 8, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926039103/ex_1054965.htm" target="_blank" rel="noopener">Moleculin Expands Annamycin to Pancreatic Cancer Research Under New Agreement with the University of Pittsburgh and UPMC Hillman Cancer Center</a></li>
+      <li><time datetime="2026-12-01">Dec 1, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926038502/ex_1052033.htm" target="_blank" rel="noopener">Moleculin Announces 99% of Surveyed Oncologists Would Consider Annamycin in Relapsed or Refractory AML</a></li>
+      <li><time datetime="2026-11-23">Nov 23, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037982/ex_1049953.htm" target="_blank" rel="noopener">Moleculin Reports 32% Blinded Remission Rate in Post-Venetoclax AML Subjects in Pivotal MIRACLE Trial; Randomized Results On Track for First Quarter of 2027</a></li>
+      <li><time datetime="2026-11-18">Nov 18, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037478/ex_1047557.htm" target="_blank" rel="noopener">Moleculin Strengthens Global Intellectual Property Portfolio Around Annamycin, Secures Korean Patent Allowance</a></li>
+      <li><time datetime="2026-09-28">Sep 28, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926031280/ex_1019749.htm" target="_blank" rel="noopener">Moleculin Announces Publication of Peer-Reviewed Cardiac Safety Analysis of Annamycin in Frontiers in Cardiovascular Medicine</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.png" alt="Moleculin" width="845" height="248">
+  <p class="footer-links"><a href="https://moleculin.com/investors/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Official investor relations</a><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001659617&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a><a href="https://moleculin.com/analyst-coverage/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Analyst coverage</a><a href="https://moleculin.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=moleculin-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">moleculin.com</a></p>
+</div>
+<div class="sources-wrap">
+<p class="sources-h">Sources</p>
+<ol class="sources">
+  <li id="fn-1"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926008841/0001437749-26-008841-index.htm" target="_blank" rel="noopener">Form 10-K for the year ended December 31, 2025</a>, filed Mar 18, 2026: anthracycline use, clinical trial table, soft tissue sarcoma results, MD Anderson licenses, annual results</li>
+  <li id="fn-2"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926039561/ex_1057288.htm" target="_blank" rel="noopener">&ldquo;Moleculin Presents Encouraging Interim Data From Pivotal MIRACLE Trial at the 68th American Society of Hematology (ASH) Annual Meeting&rdquo;</a>, press release, Dec 14, 2026: interim remission rates, monitoring committee recommendation, FDA agreement, Part B size</li>
+  <li id="fn-3"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926031280/ex_1019749.htm" target="_blank" rel="noopener">&ldquo;Moleculin Announces Publication of Peer-Reviewed Cardiac Safety Analysis of Annamycin in Frontiers in Cardiovascular Medicine&rdquo;</a>, press release, Sep 28, 2026</li>
+  <li id="fn-4"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037982/ex_1049953.htm" target="_blank" rel="noopener">&ldquo;Moleculin Reports 32% Blinded Remission Rate in Post-Venetoclax AML Subjects in Pivotal MIRACLE Trial; Randomized Results On Track for First Quarter of 2027&rdquo;</a>, press release, Nov 23, 2026: Part A population, blinded pooled rates, designations, patent term</li>
+  <li id="fn-5"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926038383/ex_1051492.htm" target="_blank" rel="noopener">Moleculin Corporate Presentation, November 2026</a>, Exhibit 99.1 to the Form 8-K filed Nov 27, 2026: executive summary (slide 3), technology portfolio (6), Annamycin profile (7 to 9), patient counts by arm and the note that statistical significance was not expected at n=45 (14), trial design and dose selection (11 to 13), doxorubicin lifetime limit and patients dosed above it (26, 27)</li>
+  <li id="fn-6"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926038978/ex_1054372.htm" target="_blank" rel="noopener">Moleculin Analyst &amp; Investor Day presentation, Dec 4, 2026</a>, Exhibit 99.1 to the Form 8-K filed Dec 7, 2026: AML patient numbers (slide 13, from American Cancer Society figures and a company estimate), advisers (5 to 9), targetable mutations (23), how Annamycin works (27 to 30), MB-106 results (33), milestones (61), further indications (63)</li>
+  <li id="fn-7"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926038502/ex_1052033.htm" target="_blank" rel="noopener">&ldquo;Moleculin Announces 99% of Surveyed Oncologists Would Consider Annamycin in Relapsed or Refractory AML&rdquo;</a>, press release, Dec 1, 2026</li>
+  <li id="fn-8"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926036164/ex_1041167.htm" target="_blank" rel="noopener">&ldquo;Preclinical Data Show Annamycin Makes Pancreatic Cancer Responsive to Checkpoint Inhibitors, Opening a Combination Path with Immunotherapies&rdquo;</a>, press release, Nov 10, 2026</li>
+  <li id="fn-9"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037012/ex_1046129.htm" target="_blank" rel="noopener">&ldquo;Moleculin Biotech Reports Third Quarter 2026 Financial Results as Pivotal MIRACLE Trial Advances Toward Key Q1 2027 Data Readout&rdquo;</a>, press release, Nov 16, 2026: WP1066 program, third quarter results</li>
+  <li id="fn-10"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926037478/ex_1047557.htm" target="_blank" rel="noopener">&ldquo;Moleculin Strengthens Global Intellectual Property Portfolio Around Annamycin, Secures Korean Patent Allowance&rdquo;</a>, press release, Nov 18, 2026</li>
+  <li id="fn-11"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926039103/ex_1054965.htm" target="_blank" rel="noopener">&ldquo;Moleculin Expands Annamycin to Pancreatic Cancer Research Under New Agreement with the University of Pittsburgh and UPMC Hillman Cancer Center&rdquo;</a>, press release, Dec 8, 2026</li>
+  <li id="fn-12"><a href="https://moleculin.com/management/" target="_blank" rel="noopener">Management</a>, moleculin.com</li>
+  <li id="fn-13"><a href="https://moleculin.com/scientific-advisory-board/" target="_blank" rel="noopener">Scientific Advisory Board</a>, moleculin.com</li>
+  <li id="fn-14"><a href="https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/0001437749-26-036901-index.htm" target="_blank" rel="noopener">Form 10-Q for the quarter ended September 30, 2026</a>, filed Nov 13, 2026: nine-month results, cash, shares outstanding at Nov 6, 2026</li>
+</ol>
+</div>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official Moleculin Biotech investor relations website. It is not affiliated with, endorsed by, or maintained by Moleculin Biotech, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://moleculin.com/investors/">moleculin.com/investors</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the company's ability to raise additional capital and to continue as a going concern, which its Form 10-Q for the quarter ended September 30, 2026 says is subject to substantial doubt; the timing and results of the MIRACLE trial, including the risk that interim, preliminary and blinded data may not be confirmed in the full Part A or Part B results; regulatory review of Annamycin and whether any designation, meeting or agreement leads to approval; continued listing on The Nasdaq Capital Market, including the monitoring period that followed its November 2026 return to bid price compliance; dilution from future financings and warrant exercises; market research that reflects hypothetical intent; reliance on third parties and on its licenses from MD Anderson; and the protection of its intellectual property. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. Figures are from Moleculin's Form 10-K for 2025, its Form 10-Q for the quarter ended September 30, 2026, its November 27 and December 4, 2026 presentations and press releases through December 14, 2026, the latest available when this page was built. Annamycin, WP1066 and WP1122 are investigational and have not been approved by any regulator. Photographs are from moleculin.com.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
